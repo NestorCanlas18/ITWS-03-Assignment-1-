@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cantarell", sans-serif;
+}
+
+body{
+    width: 90%;
+    margin-inline: auto;
+}
+
+.gutterDiv{
+    max-width: 1460px;
+    margin-inline: auto;
+}
+
+.navBar{
+    width: 100%;
+    max-width: 1700px;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #141414;
+    color: white;
+    border-radius: 5px;
+    padding-block: 10px;
+}
+
+.navBar > div{
+    height: 44px;
+    display: flex;
+    align-items: center;
+    padding-inline: 10px;
+    gap: 5px;
+}
+
+.navBar > div svg{
+    width: 25px;
+}
+
+.heroSection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-block: 80px;
+}
+
+.heroTitle{
+    width: 1200px;
+    background-color:  #e5b7fc;
+    min-height: 400px;
+    position: relative;
+    margin-right: 225px;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.heroTitle h1{
+    max-width: 620px;
+    color: #2B1B2F;
+    font-size: 50px;
+    margin-left: 40px;
+    margin-right: 36px;
+}
+
+.heroTitle svg{
+    position: absolute;
+    right: -225px;
+    top: 50px;
+    box-shadow: -20px -20px 4px rgba(0, 0, 0, .5);
+    width: 730px;
+    height: 410px;
+    border-radius: 10px;
+}
+
+.scrollToView{
+    margin-block: 40px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.scrollToView::after{
+    content: " ";
+    position: absolute;
+    height: 1px;
+    background-color: #141414;
+    width: 100%;
+    z-index: 1;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.scrollToView > div{
+    position: relative;
+    background-color: white;
+    font-size: 16px;
+    font-weight: bold;
+    height: 34px;
+    border: 1px solid #141414;
+    width: max-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-inline: 20px;
+    border-radius: 10px;
+    z-index: 2;
+}
+
+
+.articleWrapper{
+    display: grid;
+    grid-template-columns: 408px 1fr;
+    margin-bottom: 200px;
+}
+
+
+.articleSticky {
+    position: sticky;
+    top: 20px;
+}
+
+.authorInfo{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px;
+}
+
+.authorInfo > div h1{
+    font-size: 24px;
+    max-width: 260px;
+    line-height: 1.2;
+}
+.authorInfo > div h2{
+    font-size: 16px;
+    color: #737373;
+}
+
+.authorSocials{
+    display: flex;
+    gap: 20px;
+    padding-inline: 10px;
+}
+
+.authorSocials svg{
+    width: 40px;
+}
+
+
+.navCard {
+    max-width: 376px;
+    box-shadow: 0px 0px 14px rgba(0, 0, 0, .5);
+    padding: 20px;
+    padding-block-end: 40px;
+    border-radius: 8px;
+    margin-top: 32px;
+}
+
+.navCard h1{
+    font-size: 24px;
+}
+
+.navCard ul {
+    padding-inline:  32px;
+}
+
+.navCard ul li {
+    font-size: 22px;
+    font-weight: 550;
+    text-decoration: underline 2px solid #141414;
+    padding-block: 16px;
+}
+
+.articleContent{
+    background-color: #e5b7fc;
+    border-radius: 6px;
+}
+.articleContentGutter{
+    width: 90%;
+    margin-block: 40px;
+    margin-inline: auto;
+}
+
+.articleContentGutter svg{
+    width: 100%;
+}
+
+.articleContentGutter h1{
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.articleContentGutter h1 img{
+    width: 100px;
+    border-radius: 5px;
+}
+
+.articleContent p {
+    font-size: 24px;
+    margin-block: 40px;
+}
+
+.articleContentGutter span{
+    font-weight: bold;
+}
+
+.moreArticle{
+    font-size: 16px;
+    margin-top: 20px;
+    margin-inline: auto;
+    width: max-content;
+}
+.moreArticle span{
+    text-decoration: underline 2px solid #141414;
+}
+
+footer{
+    min-height: 200px;
+    display: grid;
+    place-items: center;
+    background-color: #141414;
+    color: white;
+    font-size: 25px;
+    max-width: 1700px;
+    margin-inline: auto;
+    border-radius: 10px 10px 0px 0px;
+}
+
+footer h1{
+    text-align: center;
+    padding-inline: 10px;
+}
